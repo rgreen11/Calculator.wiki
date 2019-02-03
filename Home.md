@@ -2,7 +2,7 @@
 * Working on Numbers component
 * Update state properties displayValue and prevValue
 * Update according to state property waitingforVal. If true than update prevValue with display value and update display value with button clicked value. If false than update display value with button clicked value
-**Number component consists of all the numbers and decimal point operation
+* Number component consists of all the numbers and decimal point operation
 
 # Tarek
 
