@@ -19,5 +19,5 @@
 # Day 2 Feb 5 2019:
 * We rendered the buttons on the page. Add event listeners to the each button and displayed the data in the console.log 
 * Created 3 app class functions. The changeState function is passed as prop object through components and it is invoked in the buttons event handler. The changeState accepts button value than decided what function to pass it to. If buttonVal is a number than pass the buttonVal to handleNumber function in app class, otherwise pass to handleOperation function in app class. 
-*Created Numbers component and Operator component 
-*Created services folder that has all the arithmetic functions that do the arithmetic and make the skeleton of the information to be changed in the state. The output of the arithmetic function is expected to be passed in the setState
+* Created Numbers component and Operator component 
+* Created services folder that has all the arithmetic functions that do the arithmetic and make the skeleton of the information to be changed in the state. The output of the arithmetic function is expected to be passed in the setState
