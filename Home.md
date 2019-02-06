@@ -8,9 +8,10 @@
 
 * Working on the operation component
 * Update state properties operation and waitingforVal 
-* Update operation only if displayValue is not zero.
-* If display value not zero than update operation if button value is (+,-,*,/)
-* If display Value is their and prevVal is their than run operation from values in both and put in display Value
+* If (+,-,x,/) is clicked and waitingForVal is false then
+* *  if operation is not null than compute the operation stored using displayValue and prevValue than update display value and prevValue to the result, then update operation to the button clicked operator and set waitingForVal to true
+* * Else if operation is null than update operation to the button clicked value and update prevValue to displayValue, than set waitingForVal to true.
+* If waitingForVal is true then do not allow another operation to be pressed.
 
 # Day 1 Feb 4 2019:
 * We created an empty react app than we created an empty app.js than we created a Calculator component which we created the skeleton for the calculator. We decided the Calculator component will have Number components and Operation components.
