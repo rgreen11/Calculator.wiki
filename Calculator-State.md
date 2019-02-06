@@ -1,4 +1,4 @@
-**_Sample state change for 5 + 6 x 4 = _**
+**Sample state change for 5 + 6 x 4 = **
 
 **5**                                  
 `state={
@@ -9,7 +9,6 @@
 }`
 
 **+**
-
 `state={
        displayVal:'5',
        prevVal:'5',
