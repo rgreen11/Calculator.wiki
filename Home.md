@@ -8,7 +8,7 @@
 
 * Working on the operation component
 * Update state properties operation and waitingforVal 
-* If (+,-,x,/) is clicked and waitingForVal is false then
+* If (+,-,x) is clicked and waitingForVal is false then
 * *  if operation is not null than compute the operation stored using displayValue and prevValue than update display value and prevValue to the result, then update operation to the button clicked operator and set waitingForVal to true
 * * Else if operation is null than update operation to the button clicked value and update prevValue to displayValue, than set waitingForVal to true.
 * If waitingForVal is true then do not allow another operation to be pressed.
